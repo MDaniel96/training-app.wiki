@@ -1,5 +1,5 @@
 # Commit formats 
 
-* `feat(name): Commit message #issue-number`
-* `fix(name): Commit message #issue-number`
-* `refactor(name): Commit message #issue-number`
+* `feat(Issue-title): Commit message #issue-number`
+* `fix(Issue-title): Commit message #issue-number`
+* `refactor(Issue-title): Commit message #issue-number`
